@@ -1,6 +1,3 @@
-# Passion-hub
-Plateforme web de vente et de catalogue de voitures et camions développée en PHP et MySQL (Projet de 1re année).
-
 # Passion Hub 🚗🚚
 
 **Passion Hub** est une plateforme web de vente et de présentation de voitures et de camions développée en PHP et MySQL dans le cadre d'un projet de 1re année.
